@@ -22,7 +22,6 @@ import CrimePage from "./pages/CrimePage";
 import HealthPage from "./pages/HealthPage";
 import EducationPage from "./pages/EducationPage";
 import MBTAPage from "./pages/MBTAPage";
-import AnalyticsPage from "./pages/AnalyticsPage";
 import PoliceLogsPage from "./pages/PoliceLogsPage";
 import NotFound from "./pages/NotFound";
 
@@ -50,7 +49,6 @@ const App = () => (
                 <Route path="/health" element={<HealthPage />} />
                 <Route path="/weather" element={<WeatherPage />} />
                 <Route path="/transportation" element={<TransportationPage />} />
-                <Route path="/analytics" element={<AnalyticsPage />} />
                 <Route path="/police-logs" element={<PoliceLogsPage />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>

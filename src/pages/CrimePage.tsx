@@ -44,7 +44,7 @@ export default function CrimePage() {
 
   useEffect(() => {
     if (!win) return;
-    const head = (a: string, b: string) => supabase.from("police_logs" as any).select("*", { count: "exact", head: true }).eq("action_category", "ARREST").gte("log_date", a).lte("log_date", b);
+    const head = (a: string, b: string) => supabase.from("police_logs" as any).select("id", { count: "exact", head: true }).eq("action_category", "ARREST").gte("log_date", a).lte("log_date", b);
     Promise.all([
       supabase.rpc("police_stats" as any, { since: win.since, until: win.latest, streets: null }),
       supabase.rpc("police_stats" as any, { since: win.prevSince, until: win.prevUntil, streets: null }),
